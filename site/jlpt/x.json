@@ -1,14 +1,7 @@
 {
  "version": 1,
- "built": "2026-11-29",
+ "built": "2026-11-30",
  "days": {
-  "2026-11-16": {
-   "level": "N3",
-   "kind": "reading",
-   "position": 2,
-   "url": "https://kaikalab.com/jlpt/n3/2026-11-16/reading/",
-   "text": "今日の JLPT N3 読解から1問。\n夏の行事について正しいものはどれか。\n\nA 夜空に明るい花が上がる。\nB 家を掃除する。\nC 家族と弁当を食べる。\nD 山や公園を散歩する。\n\n答えと解説はこちら（Daily JLPT N3 quiz）\nhttps://kaikalab.com/jlpt/n3/2026-11-16/reading/\n#JLPT #JLPTN3"
-  },
   "2026-11-17": {
    "level": "N2",
    "kind": "news",
@@ -85,6 +78,13 @@
    "position": 1,
    "url": "https://kaikalab.com/jlpt/n1/2026-11-29/news/",
    "text": "今日の JLPT N1 ニュースから1問。\n本文中の「本拠地」の意味として最も近いものはどれか。\n\nA 試合が行われる会場\nB 活動の中心となる場所\nC 練習に使う施設\nD チームが生まれた場所\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-11-29/news/\n#JLPT #JLPTN1"
+  },
+  "2026-11-30": {
+   "level": "N1",
+   "kind": "news",
+   "position": 1,
+   "url": "https://kaikalab.com/jlpt/n1/2026-11-30/news/",
+   "text": "今日の JLPT N1 ニュースから1問。\n本文中の「統率し指揮する」に最も近い意味の表現はどれか。\n\nA まとめて導く\nB 選手を育てる\nC 記録を残す\nD 意見を集める\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-11-30/news/\n#JLPT #JLPTN1"
   }
  }
 }
