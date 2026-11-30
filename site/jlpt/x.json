@@ -1,14 +1,7 @@
 {
  "version": 1,
- "built": "2026-11-30",
+ "built": "2026-12-01",
  "days": {
-  "2026-11-17": {
-   "level": "N2",
-   "kind": "news",
-   "position": 1,
-   "url": "https://kaikalab.com/jlpt/n2/2026-11-17/news/",
-   "text": "今日の JLPT N2 ニュースから1問。\n本文中の「千秋楽」の意味として最も近いものはどれか。\n\nA 横綱が優勝を決める日のこと\nB 興行が行われる最終日のこと\nC 本場所が始まる初日のこと\nD 力士の番付が決まる日のこと\n\n答えと解説はこちら（Daily JLPT N2 quiz）\nhttps://kaikalab.com/jlpt/n2/2026-11-17/news/\n#JLPT #JLPTN2"
-  },
   "2026-11-19": {
    "level": "N3",
    "kind": "reading",
@@ -85,6 +78,13 @@
    "position": 1,
    "url": "https://kaikalab.com/jlpt/n1/2026-11-30/news/",
    "text": "今日の JLPT N1 ニュースから1問。\n本文中の「統率し指揮する」に最も近い意味の表現はどれか。\n\nA まとめて導く\nB 選手を育てる\nC 記録を残す\nD 意見を集める\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-11-30/news/\n#JLPT #JLPTN1"
+  },
+  "2026-12-01": {
+   "level": "N3",
+   "kind": "reading",
+   "position": 2,
+   "url": "https://kaikalab.com/jlpt/n3/2026-12-01/reading/",
+   "text": "今日の JLPT N3 読解から1問。\n本文によると、夏の行事にはどのようなものがあるか。\n\nA 紅葉狩りと初詣\nB 花見と月見\nC 花火大会とお盆の行事\nD お正月と節分\n\n答えと解説はこちら（Daily JLPT N3 quiz）\nhttps://kaikalab.com/jlpt/n3/2026-12-01/reading/\n#JLPT #JLPTN3"
   }
  }
 }
