@@ -1,14 +1,7 @@
 {
  "version": 1,
- "built": "2026-12-03",
+ "built": "2026-12-04",
  "days": {
-  "2026-11-19": {
-   "level": "N3",
-   "kind": "reading",
-   "position": 1,
-   "url": "https://kaikalab.com/jlpt/n3/2026-11-19/reading/",
-   "text": "今日の JLPT N3 読解から1問。\n「学びの時間」はどんな活動ですか。\n\nA クラスメートと討論する活動\nB 給食のメニューを考える活動\nC 自分で調べたことを発表する活動\nD 教科の勉強を集中的に学ぶ活動\n\n答えと解説はこちら（Daily JLPT N3 quiz）\nhttps://kaikalab.com/jlpt/n3/2026-11-19/reading/\n#JLPT #JLPTN3"
-  },
   "2026-11-20": {
    "level": "N1",
    "kind": "reading",
@@ -92,6 +85,13 @@
    "position": 1,
    "url": "https://kaikalab.com/jlpt/n3/2026-12-02/news/",
    "text": "今日の JLPT N3 ニュースから1問。\n本文の「重賞競走」に最も近い意味のものはどれですか。\n\nA 長い距離だけを走る競走\nB 多くの馬が一度に走る競走\nC 重要な賞が与えられる競走\nD 毎年同じ馬が出る競走\n\n答えと解説はこちら（Daily JLPT N3 quiz）\nhttps://kaikalab.com/jlpt/n3/2026-12-02/news/\n#JLPT #JLPTN3"
+  },
+  "2026-12-04": {
+   "level": "N1",
+   "kind": "news",
+   "position": 1,
+   "url": "https://kaikalab.com/jlpt/n1/2026-12-04/news/",
+   "text": "今日の JLPT N1 ニュースから1問。\n本文の「秋天」とは、何を指しているか。\n\nA ドバイの競走の愛称\nB 東京競馬場の別名\nC 天皇賞（秋）の通称\nD G1勝利の回数\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-12-04/news/\n#JLPT #JLPTN1"
   }
  }
 }
