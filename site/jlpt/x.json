@@ -1,14 +1,7 @@
 {
  "version": 1,
- "built": "2026-12-09",
+ "built": "2026-12-10",
  "days": {
-  "2026-11-25": {
-   "level": "N3",
-   "kind": "reading",
-   "position": 1,
-   "url": "https://kaikalab.com/jlpt/n3/2026-11-25/reading/",
-   "text": "今日の JLPT N3 読解から1問。\nこの人が写真を撮るときに使っているものはどれですか。\n\nA 特別な機材\nB 新しいカメラ\nC 川の近くの店で買った道具\nD スマートフォン\n\n答えと解説はこちら（Daily JLPT N3 quiz）\nhttps://kaikalab.com/jlpt/n3/2026-11-25/reading/\n#JLPT #JLPTN3"
-  },
   "2026-11-27": {
    "level": "N2",
    "kind": "news",
@@ -85,6 +78,13 @@
    "position": 1,
    "url": "https://kaikalab.com/jlpt/n1/2026-12-08/news/",
    "text": "今日の JLPT N1 ニュースから1問。\n本文の「参加基準には届かなかった」に最も近い意味はどれか。\n\nA 決められた水準を大きく超えた\nB 参加の資格を失った\nC 決められた水準に達しなかった\nD 参加を自分から断った\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-12-08/news/\n#JLPT #JLPTN1"
+  },
+  "2026-12-10": {
+   "level": "N2",
+   "kind": "news",
+   "position": 1,
+   "url": "https://kaikalab.com/jlpt/n2/2026-12-10/news/",
+   "text": "今日の JLPT N2 ニュースから1問。\n本文の「勝ち抜き」に最も近い意味のものはどれか。\n\nA 次の試合を待つこと\nB 相手を破って最後まで進むこと\nC 試合を途中でやめること\nD 相手と引き分けること\n\n答えと解説はこちら（Daily JLPT N2 quiz）\nhttps://kaikalab.com/jlpt/n2/2026-12-10/news/\n#JLPT #JLPTN2"
   }
  }
 }
