@@ -23,7 +23,7 @@
 
 <section id="ja" lang="ja">
 <h1>プライバシーポリシー</h1>
-<p class="meta">HSK-GO · Kaika Lab · 最終更新日 2026年11月19日</p>
+<p class="meta">HSK-GO · Kaika Lab · 最終更新日 2026年12月9日</p>
 <p>このページは、Kaika Lab が提供する無料の Android アプリ「HSK-GO」（以下「本アプリ」）での情報の取り扱いを定めるものです。本アプリは HSK の実施団体とは関係ありません。</p>
 <h2>登録とログイン</h2>
 <p>本アプリを使うには、無料のアカウントの登録が必要です。登録とログインには Google の Firebase Authentication を使います。登録すると、次の情報が扱われます。</p>
@@ -34,17 +34,23 @@
 <li>不正な利用を防ぐために、Firebase は IP アドレスと端末の情報（ユーザー エージェント）も扱います。Google は記録した IP アドレスを数週間保管します。</li>
 </ul>
 <h2>保存する登録情報</h2>
-<p>アカウントごとに、メールアドレス・登録した日時・最後に使った日時・表示言語を Google の Cloud Firestore に保存します。これらは、アカウントの管理と、本アプリを使っている人の数を知るためだけに使います。売ったり、広告に使ったりはしません。</p>
+<p>アカウントごとに、メールアドレス・登録した日時・最後に使った日時・表示言語・目標の級を Google の Cloud Firestore に保存します。これらは、アカウントの管理、目標の級に合わせた問題を出すこと、本アプリを使っている人の数を知るためだけに使います。売ったり、広告に使ったりはしません。</p>
+<h2>模擬試験の記録</h2>
+<p>模擬試験を提出すると、その記録（級・正答数・部分ごとの点・選んだ答え・始めた日時と提出した日時）を Cloud Firestore に保存します。「成績」の画面で、これまでの記録を見られるようにするためです。</p>
+<h2>誤りの報告</h2>
+<p>解説の下の「誤りを報告」から報告を送ると、選んだ分類・書いた文・問題の番号・表示言語・アプリの版・送った日時と、アカウントの利用者 ID を Cloud Firestore に保存します。問題や解説を直すためだけに使います。報告の文には、名前や連絡先などを書かないでください。</p>
 <h2>保存する場所</h2>
 <p>Cloud Firestore のデータは、日本（東京）にある Google のデータセンターに保存します。Firebase Authentication は、米国でデータを扱います。</p>
 <h2>端末の中だけに残る情報</h2>
-<p>練習問題や模擬試験の答えは保存しません。選んだ表示言語は、お使いの端末の中にも保存されます。アプリを削除すると、端末の中の記録も消えます。</p>
+<p>練習問題の答えと記録は、お使いの端末の中だけに保存し、送りません。表示言語などの設定も端末の中に保存されます。アプリを削除すると、端末の中の記録も消えます。</p>
 <h2>アカウントの削除</h2>
-<p>アカウントはいつでもアプリの中で削除できます。ホーム画面の下の「アカウント」を開き、「アカウントを削除」を押してください。アカウントと保存した登録情報は、すぐに削除されます。ログインの情報は、Google のバックアップからも180日以内に消されます。登録したメールアドレスから <a href="mailto:support@kaikalab.com">support@kaikalab.com</a> に連絡していただいても削除できます。その場合は30日以内に削除します。詳しくは<a href="/hsk/delete-account/#ja">HSK-GO のアカウントを削除する方法</a>をご覧ください。</p>
+<p>アカウントはいつでもアプリの中で削除できます。「マイページ」の「アカウント」を開き、「アカウントを削除」を押してください。アカウント、保存した登録情報、模擬試験の記録、送った誤りの報告は、すぐに削除されます。ログインの情報は、Google のバックアップからも180日以内に消されます。利用状況の記録はアカウントと結び付けていないため、この削除の対象ではありません。登録したメールアドレスから <a href="mailto:support@kaikalab.com">support@kaikalab.com</a> に連絡していただいても削除できます。その場合は30日以内に削除します。詳しくは<a href="/hsk/delete-account/#ja">HSK-GO のアカウントを削除する方法</a>をご覧ください。</p>
+<h2>利用状況の記録（Firebase Analytics）</h2>
+<p>本アプリをよくするために、Google の Firebase Analytics で、開いた画面と、模擬試験を始めた・提出した、練習問題に答えた、「今日の単語」を開いた、という出来事を記録します。記録には、端末のアプリごとの番号（アプリ インスタンス ID）が付きます。メールアドレス・利用者 ID・選んだ答えは送りません。Android の広告 ID は集めず、この記録を広告にも使いません。</p>
 <h2>広告（第三者のサービス）</h2>
 <p>本アプリは Google AdMob で広告を表示します。AdMob は、広告の表示・効果の測定・不正の防止のために、端末の識別子（Android の広告 ID など）、IP アドレス（おおよその位置の推定に使われることがあります）、アプリの操作や動作の情報を集めることがあります。Google によるデータの扱いは、<a href="https://policies.google.com/technologies/partner-sites">Google のパートナーのサイトやアプリでのデータの使用</a>をご覧ください。</p>
 <h2>パーソナライズ広告をやめるには</h2>
-<p>端末の設定から、広告 ID の削除やリセット、パーソナライズ広告の停止ができます。</p>
+<p>端末の設定から、広告 ID の削除やリセット、パーソナライズ広告の停止ができます。欧州経済領域・英国・スイスなどでは、最初に広告についての同意の画面が出ます。選んだ内容は、「マイページ」の「広告のプライバシー設定」からいつでも変えられます。</p>
 <h2>子ども</h2>
 <p>本アプリは子ども向けに作ったものではありません。</p>
 <h2>変更について</h2>
@@ -55,7 +61,7 @@
 
 <section id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="meta">HSK-GO · Kaika Lab · Last updated 19 November 2026</p>
+<p class="meta">HSK-GO · Kaika Lab · Last updated 9 December 2026</p>
 <p>This page describes how the free Android app "HSK-GO" (the "App") provided by Kaika Lab handles information. The App is not affiliated with the organizers of the HSK.</p>
 <h2>Account registration and sign-in</h2>
 <p>To use the App, you need to create a free account. Registration and sign-in use Google's Firebase Authentication. When you register, the following information is processed:</p>
@@ -66,17 +72,23 @@
 <li>To prevent abuse, Firebase also processes your IP address and device information (user agent). Google keeps logged IP addresses for a few weeks.</li>
 </ul>
 <h2>Information we store</h2>
-<p>For each account, we store your email address, the date and time you registered, the date and time you last used the App, and your display language in Google's Cloud Firestore. We use this information only to manage your account and to know how many people use the App. We do not sell it or use it for advertising.</p>
+<p>For each account, we store your email address, the date and time you registered, the date and time you last used the App, your display language and your target level in Google's Cloud Firestore. We use this information only to manage your account, to show questions for your target level and to know how many people use the App. We do not sell it or use it for advertising.</p>
+<h2>Mock test records</h2>
+<p>When you submit a mock test, we store its record (level, number of correct answers, score for each part, the answers you chose, and when you started and submitted it) in Cloud Firestore, so that you can see your past results on the Progress screen.</p>
+<h2>Problem reports</h2>
+<p>When you send a report with "Report a problem" under an explanation, we store the category you chose, the text you wrote, the question number, your display language, the App version, the time you sent it and your account's user ID in Cloud Firestore. We use reports only to fix questions and explanations. Please do not write your name or contact details in a report.</p>
 <h2>Where the information is stored</h2>
 <p>Cloud Firestore data is stored in a Google data center in Tokyo, Japan. Firebase Authentication processes data in the United States.</p>
 <h2>Information kept only on your device</h2>
-<p>Your answers to practice questions and mock tests are not saved. The display language you choose is also stored on your device. Uninstalling the App deletes the data on your device.</p>
+<p>Your answers and records for practice questions are stored only on your device and are not sent. Settings such as your display language are also stored on your device. Uninstalling the App deletes the data on your device.</p>
 <h2>Deleting your account</h2>
-<p>You can delete your account at any time in the App: open "Account" at the bottom of the home screen and tap "Delete account". Your account and the stored registration information are deleted right away. Sign-in information is also removed from Google's backup systems within 180 days. You can also ask us to delete your account by emailing <a href="mailto:support@kaikalab.com">support@kaikalab.com</a> from your registered email address; we will delete it within 30 days. See <a href="/hsk/delete-account/#en">How to delete your HSK-GO account</a>.</p>
+<p>You can delete your account at any time in the App: open "Account" in "My page" and tap "Delete account". Your account, the stored registration information, your mock test records and the problem reports you sent are deleted right away. Sign-in information is also removed from Google's backup systems within 180 days. Usage records are not linked to your account, so they are not part of this deletion. You can also ask us to delete your account by emailing <a href="mailto:support@kaikalab.com">support@kaikalab.com</a> from your registered email address; we will delete it within 30 days. See <a href="/hsk/delete-account/#en">How to delete your HSK-GO account</a>.</p>
+<h2>Usage records (Firebase Analytics)</h2>
+<p>To improve the App, we use Google's Firebase Analytics to record which screens you open and these events: starting or submitting a mock test, answering a practice question, and opening the word of the day. The records carry a number for the App on your device (the app instance ID). We do not send your email address, user ID or the answers you chose. We do not collect the Android Advertising ID and do not use these records for advertising.</p>
 <h2>Advertising (third-party services)</h2>
 <p>The App shows ads with Google AdMob. To show ads, measure their performance and prevent fraud, AdMob may collect device identifiers (such as the Android Advertising ID), your IP address (which may be used to estimate your general location), and information about app interactions and performance. See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a> for how Google uses data.</p>
 <h2>Opting out of personalized ads</h2>
-<p>You can delete or reset your Advertising ID, or turn off personalized ads, in your device settings.</p>
+<p>You can delete or reset your Advertising ID, or turn off personalized ads, in your device settings. In the European Economic Area, the UK, Switzerland and some other regions, the App first asks for your consent about ads. You can change your choice at any time with "Ad privacy settings" in "My page".</p>
 <h2>Children</h2>
 <p>The App is not directed at children.</p>
 <h2>Changes</h2>
@@ -87,7 +99,7 @@
 
 <section id="ko" lang="ko">
 <h1>개인정보 처리방침</h1>
-<p class="meta">HSK-GO · Kaika Lab · 최종 수정일 2026년 11월 19일</p>
+<p class="meta">HSK-GO · Kaika Lab · 최종 수정일 2026년 12월 9일</p>
 <p>이 페이지는 Kaika Lab이 제공하는 무료 Android 앱 「HSK-GO」(이하 「본 앱」)에서 정보를 어떻게 다루는지 정한 것입니다. 본 앱은 HSK 시행 기관과 관계가 없습니다.</p>
 <h2>회원 가입과 로그인</h2>
 <p>본 앱을 사용하려면 무료 계정을 만들어야 합니다. 가입과 로그인에는 Google의 Firebase Authentication을 사용합니다. 가입하면 다음 정보가 처리됩니다.</p>
@@ -98,17 +110,23 @@
 <li>부정 이용을 막기 위해 Firebase는 IP 주소와 기기 정보(사용자 에이전트)도 처리합니다. Google은 기록한 IP 주소를 몇 주 동안 보관합니다.</li>
 </ul>
 <h2>저장하는 가입 정보</h2>
-<p>계정마다 이메일 주소, 가입 일시, 마지막 이용 일시, 표시 언어를 Google의 Cloud Firestore에 저장합니다. 이 정보는 계정 관리와 본 앱의 이용자 수를 파악하는 데만 사용하며, 판매하거나 광고에 사용하지 않습니다.</p>
+<p>계정마다 이메일 주소, 가입한 일시, 마지막으로 사용한 일시, 표시 언어, 목표 급수를 Google의 Cloud Firestore에 저장합니다. 이 정보는 계정 관리, 목표 급수에 맞는 문제 제공, 앱 이용자 수 파악에만 사용합니다. 판매하거나 광고에 사용하지 않습니다.</p>
+<h2>모의고사 기록</h2>
+<p>모의고사를 제출하면 그 기록(급수, 정답 수, 영역별 점수, 고른 답, 시작한 일시와 제출한 일시)을 Cloud Firestore에 저장합니다. '성적' 화면에서 지금까지의 기록을 볼 수 있게 하기 위해서입니다.</p>
+<h2>오류 신고</h2>
+<p>해설 아래의 '오류 신고'로 신고를 보내면, 고른 분류, 쓴 내용, 문제 번호, 표시 언어, 앱 버전, 보낸 일시와 계정의 이용자 ID를 Cloud Firestore에 저장합니다. 문제와 해설을 고치는 데만 사용합니다. 신고 내용에 이름이나 연락처 등을 쓰지 마세요.</p>
 <h2>저장 위치</h2>
 <p>Cloud Firestore의 데이터는 일본(도쿄)에 있는 Google 데이터 센터에 저장됩니다. Firebase Authentication은 미국에서 데이터를 처리합니다.</p>
 <h2>기기 안에만 남는 정보</h2>
-<p>연습 문제와 모의고사의 답은 저장하지 않습니다. 선택한 표시 언어는 이용자의 기기 안에도 저장됩니다. 앱을 삭제하면 기기 안의 기록도 삭제됩니다.</p>
+<p>연습 문제의 답과 기록은 사용하시는 기기 안에만 저장하고 보내지 않습니다. 표시 언어 등의 설정도 기기 안에 저장됩니다. 앱을 삭제하면 기기 안의 기록도 지워집니다.</p>
 <h2>계정 삭제</h2>
-<p>계정은 언제든지 앱 안에서 삭제할 수 있습니다. 홈 화면 아래의 「계정」을 열고 「계정 삭제」를 누르세요. 계정과 저장된 가입 정보는 바로 삭제됩니다. 로그인 정보는 Google의 백업에서도 180일 이내에 삭제됩니다. 가입한 이메일 주소로 <a href="mailto:support@kaikalab.com">support@kaikalab.com</a>에 연락하셔도 삭제할 수 있으며, 이 경우 30일 이내에 삭제합니다. 자세한 내용은 <a href="/hsk/delete-account/#ko">HSK-GO 계정 삭제 방법</a>을 참고해 주세요.</p>
+<p>계정은 언제든지 앱 안에서 삭제할 수 있습니다. '내 정보'의 '계정'을 열고 '계정 삭제'를 누르세요. 계정, 저장된 가입 정보, 모의고사 기록, 보낸 오류 신고는 바로 삭제됩니다. 로그인 정보는 Google의 백업에서도 180일 이내에 지워집니다. 이용 기록은 계정과 연결하지 않으므로 이 삭제의 대상이 아닙니다. 가입한 이메일 주소로 <a href="mailto:support@kaikalab.com">support@kaikalab.com</a>에 연락하셔도 삭제할 수 있습니다. 이 경우 30일 이내에 삭제합니다. 자세한 내용은 <a href="/hsk/delete-account/#ko">HSK-GO 계정 삭제 방법</a>을 보세요.</p>
+<h2>이용 기록(Firebase Analytics)</h2>
+<p>앱을 개선하기 위해 Google의 Firebase Analytics로 연 화면과, 모의고사 시작·제출, 연습 문제 답하기, '오늘의 단어' 열기라는 이벤트를 기록합니다. 기록에는 기기의 앱마다 붙는 번호(앱 인스턴스 ID)가 붙습니다. 이메일 주소, 이용자 ID, 고른 답은 보내지 않습니다. Android 광고 ID는 수집하지 않으며, 이 기록을 광고에도 사용하지 않습니다.</p>
 <h2>광고(제3자 서비스)</h2>
 <p>본 앱은 Google AdMob으로 광고를 표시합니다. AdMob은 광고 표시, 효과 측정, 부정 방지를 위해 기기 식별자(Android 광고 ID 등), IP 주소(대략적인 위치 추정에 쓰일 수 있음), 앱 이용과 성능에 관한 정보를 수집할 수 있습니다. Google의 데이터 처리에 대해서는 <a href="https://policies.google.com/technologies/partner-sites">Google 서비스를 사용하는 사이트 또는 앱에서 Google이 정보를 사용하는 방법</a>을 참고해 주세요.</p>
 <h2>맞춤 광고를 끄려면</h2>
-<p>기기 설정에서 광고 ID를 삭제하거나 재설정하고, 맞춤 광고를 끌 수 있습니다.</p>
+<p>기기 설정에서 광고 ID를 삭제하거나 재설정하고, 맞춤 광고를 끌 수 있습니다. 유럽 경제 지역, 영국, 스위스 등에서는 처음에 광고에 관한 동의 화면이 나옵니다. 선택한 내용은 '내 정보'의 '광고 개인정보 설정'에서 언제든지 바꿀 수 있습니다.</p>
 <h2>아동</h2>
 <p>본 앱은 아동을 대상으로 만든 앱이 아닙니다.</p>
 <h2>변경</h2>
@@ -119,7 +137,7 @@
 
 <section id="vi" lang="vi">
 <h1>Chính sách quyền riêng tư</h1>
-<p class="meta">HSK-GO · Kaika Lab · Cập nhật lần cuối ngày 19 tháng 11 năm 2026</p>
+<p class="meta">HSK-GO · Kaika Lab · Cập nhật lần cuối ngày 9 tháng 12 năm 2026</p>
 <p>Trang này mô tả cách ứng dụng Android miễn phí "HSK-GO" (sau đây gọi là "Ứng dụng") do Kaika Lab cung cấp xử lý thông tin. Ứng dụng không liên quan đến đơn vị tổ chức kỳ thi HSK.</p>
 <h2>Đăng ký và đăng nhập</h2>
 <p>Để dùng Ứng dụng, bạn cần tạo một tài khoản miễn phí. Việc đăng ký và đăng nhập sử dụng Firebase Authentication của Google. Khi bạn đăng ký, các thông tin sau được xử lý:</p>
@@ -130,17 +148,23 @@
 <li>Để ngăn chặn việc sử dụng trái phép, Firebase cũng xử lý địa chỉ IP và thông tin thiết bị (user agent). Google lưu các địa chỉ IP đã ghi lại trong vài tuần.</li>
 </ul>
 <h2>Thông tin đăng ký được lưu</h2>
-<p>Với mỗi tài khoản, chúng tôi lưu địa chỉ email, thời điểm đăng ký, thời điểm sử dụng gần nhất và ngôn ngữ hiển thị trong Cloud Firestore của Google. Thông tin này chỉ dùng để quản lý tài khoản và để biết số người dùng Ứng dụng. Chúng tôi không bán và không dùng cho quảng cáo.</p>
+<p>Với mỗi tài khoản, chúng tôi lưu địa chỉ email, thời điểm đăng ký, thời điểm dùng ứng dụng gần nhất, ngôn ngữ hiển thị và cấp độ mục tiêu trong Cloud Firestore của Google. Chúng tôi chỉ dùng các thông tin này để quản lý tài khoản, đưa ra câu hỏi theo cấp độ mục tiêu và biết số người dùng ứng dụng. Chúng tôi không bán hay dùng chúng cho quảng cáo.</p>
+<h2>Kết quả thi thử</h2>
+<p>Khi bạn nộp bài thi thử, chúng tôi lưu kết quả (cấp độ, số câu đúng, điểm từng phần, các đáp án bạn chọn, thời điểm bắt đầu và nộp bài) trong Cloud Firestore, để bạn xem lại kết quả trước đây ở màn hình Tiến độ.</p>
+<h2>Báo lỗi</h2>
+<p>Khi bạn gửi báo lỗi bằng nút "Báo lỗi" dưới phần giải thích, chúng tôi lưu loại lỗi bạn chọn, nội dung bạn viết, số câu hỏi, ngôn ngữ hiển thị, phiên bản ứng dụng, thời điểm gửi và ID người dùng của tài khoản trong Cloud Firestore. Chúng tôi chỉ dùng báo lỗi để sửa câu hỏi và giải thích. Vui lòng không viết tên hay thông tin liên lạc trong báo lỗi.</p>
 <h2>Nơi lưu trữ</h2>
 <p>Dữ liệu Cloud Firestore được lưu tại trung tâm dữ liệu của Google ở Tokyo, Nhật Bản. Firebase Authentication xử lý dữ liệu tại Hoa Kỳ.</p>
 <h2>Thông tin chỉ lưu trên thiết bị</h2>
-<p>Câu trả lời trong bài luyện tập và bài thi thử không được lưu. Ngôn ngữ hiển thị bạn chọn cũng được lưu trên thiết bị của bạn. Khi gỡ Ứng dụng, dữ liệu trên thiết bị cũng bị xóa.</p>
+<p>Đáp án và kết quả luyện tập chỉ được lưu trên thiết bị của bạn và không được gửi đi. Các cài đặt như ngôn ngữ hiển thị cũng được lưu trên thiết bị. Khi gỡ ứng dụng, dữ liệu trên thiết bị cũng bị xóa.</p>
 <h2>Xóa tài khoản</h2>
-<p>Bạn có thể xóa tài khoản bất cứ lúc nào trong Ứng dụng: mở "Tài khoản" ở cuối màn hình chính và nhấn "Xóa tài khoản". Tài khoản và thông tin đăng ký đã lưu sẽ bị xóa ngay. Thông tin đăng nhập cũng bị xóa khỏi hệ thống sao lưu của Google trong vòng 180 ngày. Bạn cũng có thể gửi email đến <a href="mailto:support@kaikalab.com">support@kaikalab.com</a> từ địa chỉ email đã đăng ký để yêu cầu xóa; khi đó chúng tôi sẽ xóa trong vòng 30 ngày. Xem <a href="/hsk/delete-account/#vi">Cách xóa tài khoản HSK-GO</a>.</p>
+<p>Bạn có thể xóa tài khoản bất cứ lúc nào trong ứng dụng: mở "Tài khoản" trong "Cá nhân" rồi chạm "Xóa tài khoản". Tài khoản, thông tin đăng ký đã lưu, kết quả thi thử và các báo lỗi bạn đã gửi sẽ bị xóa ngay. Thông tin đăng nhập cũng được xóa khỏi bản sao lưu của Google trong vòng 180 ngày. Ghi nhận sử dụng không gắn với tài khoản nên không thuộc phạm vi xóa này. Bạn cũng có thể yêu cầu xóa bằng cách gửi email đến <a href="mailto:support@kaikalab.com">support@kaikalab.com</a> từ địa chỉ email đã đăng ký; chúng tôi sẽ xóa trong vòng 30 ngày. Xem <a href="/hsk/delete-account/#vi">Cách xóa tài khoản HSK-GO</a>.</p>
+<h2>Ghi nhận sử dụng (Firebase Analytics)</h2>
+<p>Để cải thiện ứng dụng, chúng tôi dùng Firebase Analytics của Google để ghi lại các màn hình bạn mở và các sự kiện: bắt đầu hoặc nộp bài thi thử, trả lời câu luyện tập và mở "Từ của ngày hôm nay". Bản ghi có kèm một mã cho ứng dụng trên thiết bị của bạn (ID phiên bản ứng dụng). Chúng tôi không gửi email, ID người dùng hay đáp án bạn chọn. Chúng tôi không thu thập ID quảng cáo Android và không dùng các bản ghi này cho quảng cáo.</p>
 <h2>Quảng cáo (dịch vụ của bên thứ ba)</h2>
 <p>Ứng dụng hiển thị quảng cáo bằng Google AdMob. Để hiển thị quảng cáo, đo lường hiệu quả và ngăn chặn gian lận, AdMob có thể thu thập mã nhận dạng thiết bị (như ID quảng cáo Android), địa chỉ IP (có thể dùng để ước tính vị trí gần đúng) và thông tin về thao tác và hiệu suất của ứng dụng. Xem <a href="https://policies.google.com/technologies/partner-sites">Cách Google sử dụng thông tin từ các trang web hoặc ứng dụng sử dụng dịch vụ của Google</a> để biết Google xử lý dữ liệu như thế nào.</p>
 <h2>Tắt quảng cáo được cá nhân hóa</h2>
-<p>Bạn có thể xóa hoặc đặt lại ID quảng cáo, hoặc tắt quảng cáo được cá nhân hóa trong phần cài đặt của thiết bị.</p>
+<p>Bạn có thể xóa hoặc đặt lại ID quảng cáo, hoặc tắt quảng cáo được cá nhân hóa trong cài đặt thiết bị. Ở Khu vực Kinh tế Châu Âu, Vương quốc Anh, Thụy Sĩ và một số nơi khác, ứng dụng sẽ hỏi sự đồng ý về quảng cáo trước. Bạn có thể đổi lựa chọn bất cứ lúc nào bằng "Cài đặt quyền riêng tư quảng cáo" trong "Cá nhân".</p>
 <h2>Trẻ em</h2>
 <p>Ứng dụng không được làm cho trẻ em.</p>
 <h2>Thay đổi</h2>
@@ -151,7 +175,7 @@
 
 <section id="id" lang="id">
 <h1>Kebijakan Privasi</h1>
-<p class="meta">HSK-GO · Kaika Lab · Terakhir diperbarui 19 November 2026</p>
+<p class="meta">HSK-GO · Kaika Lab · Terakhir diperbarui 9 Desember 2026</p>
 <p>Halaman ini menjelaskan bagaimana aplikasi Android gratis "HSK-GO" ("Aplikasi") dari Kaika Lab menangani informasi. Aplikasi ini tidak berafiliasi dengan penyelenggara HSK.</p>
 <h2>Pendaftaran dan masuk</h2>
 <p>Untuk memakai Aplikasi, Anda perlu membuat akun gratis. Pendaftaran dan masuk menggunakan Firebase Authentication dari Google. Saat Anda mendaftar, informasi berikut diproses:</p>
@@ -162,17 +186,23 @@
 <li>Untuk mencegah penyalahgunaan, Firebase juga memproses alamat IP dan informasi perangkat (user agent). Google menyimpan alamat IP yang dicatat selama beberapa minggu.</li>
 </ul>
 <h2>Informasi pendaftaran yang disimpan</h2>
-<p>Untuk setiap akun, kami menyimpan alamat email, waktu pendaftaran, waktu terakhir memakai Aplikasi, dan bahasa tampilan di Cloud Firestore milik Google. Informasi ini hanya dipakai untuk mengelola akun dan mengetahui jumlah pengguna Aplikasi. Kami tidak menjualnya dan tidak memakainya untuk iklan.</p>
+<p>Untuk setiap akun, kami menyimpan alamat email, waktu pendaftaran, waktu terakhir memakai aplikasi, bahasa tampilan, dan tingkat target di Cloud Firestore milik Google. Informasi ini hanya kami pakai untuk mengelola akun, menampilkan soal sesuai tingkat target, dan mengetahui jumlah pengguna aplikasi. Kami tidak menjualnya atau memakainya untuk iklan.</p>
+<h2>Catatan tes simulasi</h2>
+<p>Saat Anda mengirim tes simulasi, kami menyimpan catatannya (tingkat, jumlah jawaban benar, nilai tiap bagian, jawaban yang Anda pilih, serta waktu mulai dan kirim) di Cloud Firestore, agar Anda dapat melihat hasil sebelumnya di layar Kemajuan.</p>
+<h2>Laporan kesalahan</h2>
+<p>Saat Anda mengirim laporan lewat "Laporkan kesalahan" di bawah pembahasan, kami menyimpan kategori yang Anda pilih, teks yang Anda tulis, nomor soal, bahasa tampilan, versi aplikasi, waktu pengiriman, dan ID pengguna akun Anda di Cloud Firestore. Laporan hanya kami pakai untuk memperbaiki soal dan pembahasan. Mohon jangan menulis nama atau kontak Anda dalam laporan.</p>
 <h2>Lokasi penyimpanan</h2>
 <p>Data Cloud Firestore disimpan di pusat data Google di Tokyo, Jepang. Firebase Authentication memproses data di Amerika Serikat.</p>
 <h2>Informasi yang hanya ada di perangkat</h2>
-<p>Jawaban latihan soal dan tes simulasi tidak disimpan. Bahasa tampilan yang Anda pilih juga disimpan di perangkat Anda. Menghapus Aplikasi juga menghapus data di perangkat Anda.</p>
+<p>Jawaban dan catatan latihan soal hanya disimpan di perangkat Anda dan tidak dikirim. Pengaturan seperti bahasa tampilan juga disimpan di perangkat. Menghapus aplikasi akan menghapus data di perangkat.</p>
 <h2>Menghapus akun</h2>
-<p>Anda dapat menghapus akun kapan saja di dalam Aplikasi: buka "Akun" di bagian bawah layar beranda, lalu ketuk "Hapus akun". Akun dan informasi pendaftaran yang disimpan langsung dihapus. Informasi masuk juga dihapus dari sistem cadangan Google dalam 180 hari. Anda juga dapat meminta penghapusan dengan mengirim email ke <a href="mailto:support@kaikalab.com">support@kaikalab.com</a> dari alamat email yang terdaftar; kami akan menghapusnya dalam 30 hari. Lihat <a href="/hsk/delete-account/#id">Cara menghapus akun HSK-GO</a>.</p>
+<p>Anda dapat menghapus akun kapan saja di aplikasi: buka "Akun" di "Saya", lalu ketuk "Hapus akun". Akun, data pendaftaran yang tersimpan, catatan tes simulasi, dan laporan kesalahan yang Anda kirim langsung dihapus. Informasi masuk juga dihapus dari cadangan Google dalam 180 hari. Catatan penggunaan tidak terhubung ke akun Anda sehingga tidak termasuk dalam penghapusan ini. Anda juga dapat meminta penghapusan dengan mengirim email ke <a href="mailto:support@kaikalab.com">support@kaikalab.com</a> dari alamat email terdaftar; kami akan menghapusnya dalam 30 hari. Lihat <a href="/hsk/delete-account/#id">Cara menghapus akun HSK-GO</a>.</p>
+<h2>Catatan penggunaan (Firebase Analytics)</h2>
+<p>Untuk memperbaiki aplikasi, kami memakai Firebase Analytics dari Google untuk mencatat layar yang Anda buka dan peristiwa berikut: memulai atau mengirim tes simulasi, menjawab latihan soal, dan membuka "Kata hari ini". Catatan ini membawa nomor untuk aplikasi di perangkat Anda (ID instance aplikasi). Kami tidak mengirim alamat email, ID pengguna, atau jawaban yang Anda pilih. Kami tidak mengumpulkan ID iklan Android dan tidak memakai catatan ini untuk iklan.</p>
 <h2>Iklan (layanan pihak ketiga)</h2>
 <p>Aplikasi menampilkan iklan melalui Google AdMob. Untuk menampilkan iklan, mengukur kinerjanya, dan mencegah penipuan, AdMob dapat mengumpulkan pengenal perangkat (seperti ID Iklan Android), alamat IP (yang dapat digunakan untuk memperkirakan lokasi umum), serta informasi tentang interaksi dan kinerja aplikasi. Lihat <a href="https://policies.google.com/technologies/partner-sites">Cara Google menggunakan informasi dari situs atau aplikasi yang menggunakan layanan kami</a> untuk mengetahui cara Google menggunakan data.</p>
 <h2>Menonaktifkan iklan yang dipersonalisasi</h2>
-<p>Anda dapat menghapus atau mengatur ulang ID Iklan, atau menonaktifkan iklan yang dipersonalisasi, di pengaturan perangkat.</p>
+<p>Anda dapat menghapus atau mengatur ulang ID iklan, atau mematikan iklan yang dipersonalisasi, di pengaturan perangkat. Di Kawasan Ekonomi Eropa, Inggris, Swiss, dan beberapa wilayah lain, aplikasi lebih dulu meminta persetujuan Anda tentang iklan. Anda dapat mengubah pilihan kapan saja lewat "Pengaturan privasi iklan" di "Saya".</p>
 <h2>Anak-anak</h2>
 <p>Aplikasi ini tidak ditujukan untuk anak-anak.</p>
 <h2>Perubahan</h2>
@@ -183,7 +213,7 @@
 
 <section id="ne" lang="ne">
 <h1>गोपनीयता नीति</h1>
-<p class="meta">HSK-GO · Kaika Lab · अन्तिम पटक अद्यावधिक: 2026 नोभेम्बर 19</p>
+<p class="meta">HSK-GO · Kaika Lab · अन्तिम पटक अद्यावधिक: 2026 डिसेम्बर 9</p>
 <p>यो पृष्ठले Kaika Lab ले उपलब्ध गराएको निःशुल्क Android एप "HSK-GO" (यसपछि "एप") ले जानकारी कसरी व्यवस्थापन गर्छ भन्ने बताउँछ। यो एपको HSK सञ्चालन गर्ने संस्थासँग कुनै सम्बन्ध छैन।</p>
 <h2>दर्ता र लगइन</h2>
 <p>एप प्रयोग गर्न निःशुल्क खाता बनाउनुपर्छ। दर्ता र लगइनका लागि Google को Firebase Authentication प्रयोग गरिन्छ। दर्ता गर्दा तलका जानकारी प्रयोग हुन्छन्:</p>
@@ -194,17 +224,23 @@
 <li>दुरुपयोग रोक्न Firebase ले IP ठेगाना र उपकरणको जानकारी (user agent) पनि प्रयोग गर्छ। Google ले रेकर्ड गरिएका IP ठेगाना केही हप्तासम्म राख्छ।</li>
 </ul>
 <h2>राखिने दर्ताको जानकारी</h2>
-<p>हरेक खाताका लागि इमेल ठेगाना, दर्ता गरेको मिति-समय, अन्तिम पटक प्रयोग गरेको मिति-समय र प्रदर्शन भाषा Google को Cloud Firestore मा राखिन्छ। यी जानकारी खाता व्यवस्थापन र एप प्रयोग गर्नेहरूको सङ्ख्या थाहा पाउन मात्र प्रयोग गरिन्छ। हामी यसलाई बेच्दैनौं र विज्ञापनमा प्रयोग गर्दैनौं।</p>
+<p>हरेक खाताका लागि इमेल ठेगाना, दर्ता गरेको मिति-समय, अन्तिम पटक प्रयोग गरेको मिति-समय, प्रदर्शन भाषा र लक्ष्य स्तर Google को Cloud Firestore मा राखिन्छ। यी जानकारी खाता व्यवस्थापन, लक्ष्य स्तरअनुसार प्रश्न देखाउन र एप प्रयोग गर्नेहरूको सङ्ख्या थाहा पाउन मात्र प्रयोग गरिन्छ। हामी यसलाई बेच्दैनौं र विज्ञापनमा प्रयोग गर्दैनौं।</p>
+<h2>नमुना परीक्षाको रेकर्ड</h2>
+<p>नमुना परीक्षा बुझाउँदा त्यसको रेकर्ड (स्तर, सही उत्तरको सङ्ख्या, भागअनुसारको अङ्क, छानेका उत्तर, सुरु र बुझाएको मिति-समय) Cloud Firestore मा राखिन्छ। "प्रगति" पृष्ठमा पहिलेका नतिजा हेर्न मिलोस् भनेर यसो गरिन्छ।</p>
+<h2>गल्ती रिपोर्ट</h2>
+<p>व्याख्याको तलको "गल्ती रिपोर्ट गर्नुहोस्" बाट रिपोर्ट पठाउँदा छानेको प्रकार, लेखेको पाठ, प्रश्नको नम्बर, प्रदर्शन भाषा, एपको संस्करण, पठाएको मिति-समय र खाताको प्रयोगकर्ता ID Cloud Firestore मा राखिन्छ। प्रश्न र व्याख्या सुधार्न मात्र प्रयोग गरिन्छ। रिपोर्टमा आफ्नो नाम वा सम्पर्क विवरण नलेख्नुहोस्।</p>
 <h2>राखिने ठाउँ</h2>
 <p>Cloud Firestore को डेटा जापान (टोकियो) मा रहेको Google को डेटा सेन्टरमा राखिन्छ। Firebase Authentication ले संयुक्त राज्य अमेरिकामा डेटा प्रयोग गर्छ।</p>
 <h2>उपकरणमा मात्र रहने जानकारी</h2>
-<p>अभ्यास प्रश्न र नमुना परीक्षाका उत्तरहरू सुरक्षित गरिँदैनन्। तपाईंले छानेको भाषा तपाईंको उपकरणमा पनि राखिन्छ। एप हटाउँदा उपकरणमा भएको डेटा पनि मेटिन्छ।</p>
+<p>अभ्यास प्रश्नका उत्तर र रेकर्ड तपाईंको उपकरणमा मात्र राखिन्छ, पठाइँदैन। प्रदर्शन भाषाजस्ता सेटिङ पनि उपकरणमै राखिन्छ। एप हटाउँदा उपकरणभित्रको रेकर्ड पनि मेटिन्छ।</p>
 <h2>खाता मेटाउने</h2>
-<p>तपाईं जुनसुकै बेला एपभित्रै खाता मेटाउन सक्नुहुन्छ: होम स्क्रिनको तल "खाता" खोल्नुहोस् र "खाता मेटाउनुहोस्" थिच्नुहोस्। खाता र राखिएको दर्ताको जानकारी तुरुन्तै मेटिन्छ। लगइनको जानकारी Google को ब्याकअपबाट पनि 180 दिनभित्र मेटिन्छ। दर्ता गरेको इमेल ठेगानाबाट <a href="mailto:support@kaikalab.com">support@kaikalab.com</a> मा इमेल पठाएर पनि मेटाउन अनुरोध गर्न सक्नुहुन्छ; त्यसमा हामी 30 दिनभित्र मेटाउँछौं। थप जानकारीका लागि <a href="/hsk/delete-account/#ne">HSK-GO खाता मेटाउने तरिका</a> हेर्नुहोस्।</p>
+<p>एपभित्रबाट जुनसुकै बेला खाता मेटाउन सकिन्छ: "मेरो पृष्ठ" को "खाता" खोलेर "खाता मेटाउनुहोस्" थिच्नुहोस्। खाता, राखिएको दर्ताको जानकारी, नमुना परीक्षाको रेकर्ड र पठाएका गल्ती रिपोर्ट तुरुन्तै मेटिन्छन्। लगइनको जानकारी Google को ब्याकअपबाट पनि 180 दिनभित्र मेटिन्छ। प्रयोगको रेकर्ड खातासँग जोडिएको छैन, त्यसैले यो मेटाइमा पर्दैन। दर्ता गरेको इमेल ठेगानाबाट <a href="mailto:support@kaikalab.com">support@kaikalab.com</a> मा सम्पर्क गरेर पनि मेटाउन सकिन्छ; त्यसमा हामी 30 दिनभित्र मेटाउँछौं। थप जानकारीका लागि <a href="/hsk/delete-account/#ne">HSK-GO खाता मेटाउने तरिका</a> हेर्नुहोस्।</p>
+<h2>प्रयोगको रेकर्ड (Firebase Analytics)</h2>
+<p>एप राम्रो बनाउन Google को Firebase Analytics ले खोलेका पृष्ठ र यी घटना रेकर्ड गर्छ: नमुना परीक्षा सुरु वा बुझाउनु, अभ्यास प्रश्नको उत्तर दिनु, र "आजको शब्द" खोल्नु। रेकर्डमा उपकरणको एपका लागि एउटा नम्बर (एप इन्स्टेन्स ID) हुन्छ। इमेल ठेगाना, प्रयोगकर्ता ID र छानेका उत्तर पठाइँदैन। Android विज्ञापन ID सङ्कलन गरिँदैन र यो रेकर्ड विज्ञापनमा प्रयोग गरिँदैन।</p>
 <h2>विज्ञापन (तेस्रो पक्षको सेवा)</h2>
 <p>एपले Google AdMob मार्फत विज्ञापन देखाउँछ। विज्ञापन देखाउन, त्यसको प्रभाव मापन गर्न र ठगी रोक्न AdMob ले उपकरण पहिचानकर्ता (जस्तै Android विज्ञापन ID), IP ठेगाना (अनुमानित स्थान थाहा पाउन प्रयोग हुन सक्छ) र एपको प्रयोग तथा कार्यसम्पादनसम्बन्धी जानकारी सङ्कलन गर्न सक्छ। Google ले डेटा कसरी प्रयोग गर्छ भन्ने बारे <a href="https://policies.google.com/technologies/partner-sites">Google का सेवा प्रयोग गर्ने साइट वा एपबाट Google ले जानकारी कसरी प्रयोग गर्छ</a> हेर्नुहोस्।</p>
 <h2>व्यक्तिगत विज्ञापन बन्द गर्न</h2>
-<p>उपकरणको सेटिङबाट विज्ञापन ID मेटाउन वा रिसेट गर्न, वा व्यक्तिगत विज्ञापन बन्द गर्न सकिन्छ।</p>
+<p>उपकरणको सेटिङबाट विज्ञापन ID मेटाउन वा रिसेट गर्न, र व्यक्तिगत विज्ञापन बन्द गर्न सकिन्छ। युरोपेली आर्थिक क्षेत्र, बेलायत, स्विट्जरल्यान्ड लगायत केही ठाउँमा सुरुमा विज्ञापनबारे सहमतिको पृष्ठ देखिन्छ। छानेको कुरा "मेरो पृष्ठ" को "विज्ञापन गोपनीयता सेटिङ" बाट जुनसुकै बेला बदल्न सकिन्छ।</p>
 <h2>बालबालिका</h2>
 <p>यो एप बालबालिकाका लागि बनाइएको होइन।</p>
 <h2>परिवर्तन</h2>
@@ -215,7 +251,7 @@
 
 <section id="my" lang="my">
 <h1>ကိုယ်ရေးအချက်အလက် မူဝါဒ</h1>
-<p class="meta">HSK-GO · Kaika Lab · နောက်ဆုံး ပြင်ဆင်သည့်နေ့ 2026 ခုနှစ် နိုဝင်ဘာ 19</p>
+<p class="meta">HSK-GO · Kaika Lab · နောက်ဆုံး ပြင်ဆင်သည့်နေ့ 2026 ခုနှစ် ဒီဇင်ဘာ 9</p>
 <p>ဤစာမျက်နှာသည် Kaika Lab ပေးသော အခမဲ့ Android အက်ပ် "HSK-GO" (နောက်ပိုင်းတွင် "အက်ပ်") က အချက်အလက်များကို မည်သို့ ကိုင်တွယ်သည်ကို ဖော်ပြသည်။ ဤအက်ပ်သည် HSK စီစဉ်သူများနှင့် မသက်ဆိုင်ပါ။</p>
 <h2>စာရင်းသွင်းခြင်းနှင့် ဝင်ရောက်ခြင်း</h2>
 <p>အက်ပ်ကို သုံးရန် အခမဲ့ အကောင့်တစ်ခု ဖွင့်ရန် လိုအပ်သည်။ စာရင်းသွင်းခြင်းနှင့် ဝင်ရောက်ခြင်းအတွက် Google ၏ Firebase Authentication ကို အသုံးပြုသည်။ စာရင်းသွင်းသောအခါ အောက်ပါ အချက်အလက်များကို ကိုင်တွယ်သည်-</p>
@@ -226,17 +262,23 @@
 <li>အလွဲသုံးစားမှုကို ကာကွယ်ရန် Firebase သည် IP လိပ်စာနှင့် စက်၏ အချက်အလက် (user agent) ကိုလည်း ကိုင်တွယ်သည်။ Google သည် မှတ်တမ်းတင်ထားသော IP လိပ်စာများကို ရက်သတ္တပတ်အနည်းငယ် သိမ်းထားသည်။</li>
 </ul>
 <h2>သိမ်းဆည်းသော စာရင်းသွင်း အချက်အလက်</h2>
-<p>အကောင့်တစ်ခုစီအတွက် အီးမေးလ်လိပ်စာ၊ စာရင်းသွင်းသည့် အချိန်၊ နောက်ဆုံး အသုံးပြုသည့် အချိန်နှင့် ပြသသည့် ဘာသာစကားကို Google ၏ Cloud Firestore တွင် သိမ်းသည်။ ဤအချက်အလက်များကို အကောင့် စီမံရန်နှင့် အက်ပ်ကို သုံးသူ အရေအတွက် သိရန်အတွက်သာ အသုံးပြုသည်။ ရောင်းချခြင်း သို့မဟုတ် ကြော်ငြာအတွက် အသုံးပြုခြင်း မပြုပါ။</p>
+<p>အကောင့်တစ်ခုစီအတွက် အီးမေးလ်လိပ်စာ၊ စာရင်းသွင်းသည့် အချိန်၊ နောက်ဆုံး အသုံးပြုသည့် အချိန်၊ ပြသသည့် ဘာသာစကားနှင့် ပစ်မှတ်အဆင့်ကို Google ၏ Cloud Firestore တွင် သိမ်းသည်။ ဤအချက်အလက်များကို အကောင့် စီမံရန်၊ ပစ်မှတ်အဆင့်နှင့် ကိုက်ညီသော မေးခွန်းများ ပြရန်နှင့် အက်ပ်ကို သုံးသူ အရေအတွက် သိရန်အတွက်သာ အသုံးပြုသည်။ ရောင်းချခြင်း သို့မဟုတ် ကြော်ငြာအတွက် အသုံးပြုခြင်း မပြုပါ။</p>
+<h2>စမ်းသပ်စာမေးပွဲ မှတ်တမ်း</h2>
+<p>စမ်းသပ်စာမေးပွဲကို တင်သွင်းသောအခါ ၎င်း၏ မှတ်တမ်း (အဆင့်၊ အဖြေမှန် အရေအတွက်၊ အပိုင်းအလိုက် အမှတ်၊ ရွေးခဲ့သော အဖြေများ၊ စတင်ချိန်နှင့် တင်သွင်းချိန်) ကို Cloud Firestore တွင် သိမ်းသည်။ "တိုးတက်မှု" စာမျက်နှာတွင် ယခင် ရလဒ်များကို ကြည့်နိုင်ရန် ဖြစ်သည်။</p>
+<h2>အမှား သတင်းပို့ချက်</h2>
+<p>ရှင်းလင်းချက်အောက်ရှိ "အမှားကို သတင်းပို့ရန်" ဖြင့် ပို့သောအခါ ရွေးခဲ့သော အမျိုးအစား၊ ရေးခဲ့သော စာ၊ မေးခွန်း နံပါတ်၊ ပြသသည့် ဘာသာစကား၊ အက်ပ်ဗားရှင်း၊ ပို့ချိန်နှင့် အကောင့်၏ အသုံးပြုသူ ID ကို Cloud Firestore တွင် သိမ်းသည်။ မေးခွန်းနှင့် ရှင်းလင်းချက်များ ပြင်ရန်အတွက်သာ အသုံးပြုသည်။ သတင်းပို့ချက်တွင် အမည် သို့မဟုတ် ဆက်သွယ်ရန် အချက်အလက် မရေးပါနှင့်။</p>
 <h2>သိမ်းဆည်းသည့် နေရာ</h2>
 <p>Cloud Firestore ၏ ဒေတာကို ဂျပန်နိုင်ငံ (တိုကျို) ရှိ Google ဒေတာစင်တာတွင် သိမ်းသည်။ Firebase Authentication သည် အမေရိကန်ပြည်ထောင်စုတွင် ဒေတာကို ကိုင်တွယ်သည်။</p>
 <h2>စက်ထဲတွင်သာ ကျန်သော အချက်အလက်</h2>
-<p>လေ့ကျင့်ခန်းနှင့် စမ်းသပ်စာမေးပွဲ၏ အဖြေများကို မသိမ်းဆည်းပါ။ သင်ရွေးချယ်ထားသော ဘာသာစကားကို သင့်စက်ထဲတွင်လည်း သိမ်းသည်။ အက်ပ်ကို ဖျက်လိုက်လျှင် စက်ထဲရှိ ဒေတာလည်း ပျက်သွားမည်။</p>
+<p>လေ့ကျင့်ခန်း၏ အဖြေနှင့် မှတ်တမ်းများကို သင့်ဖုန်းထဲတွင်သာ သိမ်းပြီး မပို့ပါ။ ပြသသည့် ဘာသာစကား စသည့် ဆက်တင်များကိုလည်း ဖုန်းထဲတွင် သိမ်းသည်။ အက်ပ်ကို ဖျက်လျှင် ဖုန်းထဲရှိ မှတ်တမ်းများလည်း ပျက်သည်။</p>
 <h2>အကောင့် ဖျက်ခြင်း</h2>
-<p>အကောင့်ကို အက်ပ်ထဲတွင် အချိန်မရွေး ဖျက်နိုင်သည်- ပင်မစာမျက်နှာ၏ အောက်ခြေရှိ "အကောင့်" ကို ဖွင့်ပြီး "အကောင့် ဖျက်ရန်" ကို နှိပ်ပါ။ အကောင့်နှင့် သိမ်းထားသော စာရင်းသွင်း အချက်အလက်များကို ချက်ချင်း ဖျက်မည်။ ဝင်ရောက်မှု အချက်အလက်များကို Google ၏ အရန်သိမ်းစနစ်မှလည်း ရက် 180 အတွင်း ဖျက်မည်။ စာရင်းသွင်းထားသော အီးမေးလ်လိပ်စာမှ <a href="mailto:support@kaikalab.com">support@kaikalab.com</a> သို့ အီးမေးလ်ပို့၍လည်း ဖျက်ရန် တောင်းဆိုနိုင်သည်။ ထိုသို့ဆိုလျှင် ရက် 30 အတွင်း ဖျက်ပေးမည်။ အသေးစိတ်ကို <a href="/hsk/delete-account/#my">HSK-GO အကောင့် ဖျက်နည်း</a> တွင် ကြည့်ပါ။</p>
+<p>အက်ပ်ထဲတွင် အချိန်မရွေး အကောင့်ကို ဖျက်နိုင်သည်- "ပရိုဖိုင်" ရှိ "အကောင့်" ကို ဖွင့်ပြီး "အကောင့် ဖျက်ရန်" ကို နှိပ်ပါ။ အကောင့်၊ သိမ်းထားသော စာရင်းသွင်းအချက်အလက်၊ စမ်းသပ်စာမေးပွဲ မှတ်တမ်းနှင့် ပို့ခဲ့သော အမှား သတင်းပို့ချက်များကို ချက်ချင်း ဖျက်သည်။ ဝင်ရောက်မှု အချက်အလက်ကို Google ၏ အရန်သိမ်းဆည်းမှုမှလည်း ရက် 180 အတွင်း ဖျက်သည်။ အသုံးပြုမှု မှတ်တမ်းသည် အကောင့်နှင့် မချိတ်ဆက်ထားသဖြင့် ဤဖျက်ခြင်းတွင် မပါဝင်ပါ။ စာရင်းသွင်းထားသော အီးမေးလ်လိပ်စာမှ <a href="mailto:support@kaikalab.com">support@kaikalab.com</a> သို့ ဆက်သွယ်၍လည်း ဖျက်နိုင်သည်။ ထိုသို့ဆိုလျှင် ရက် 30 အတွင်း ဖျက်ပေးမည်။ အသေးစိတ်ကို <a href="/hsk/delete-account/#my">HSK-GO အကောင့် ဖျက်နည်း</a> တွင် ကြည့်ပါ။</p>
+<h2>အသုံးပြုမှု မှတ်တမ်း (Firebase Analytics)</h2>
+<p>အက်ပ်ကို ပိုကောင်းအောင် Google ၏ Firebase Analytics ဖြင့် ဖွင့်ခဲ့သော စာမျက်နှာများနှင့် ဤဖြစ်ရပ်များကို မှတ်တမ်းတင်သည်- စမ်းသပ်စာမေးပွဲ စတင်ခြင်း သို့မဟုတ် တင်သွင်းခြင်း၊ လေ့ကျင့်ခန်း ဖြေခြင်းနှင့် "ဒီနေ့၏ စကားလုံး" ဖွင့်ခြင်း။ မှတ်တမ်းတွင် သင့်ဖုန်းရှိ အက်ပ်အတွက် နံပါတ်တစ်ခု (app instance ID) ပါသည်။ အီးမေးလ်လိပ်စာ၊ အသုံးပြုသူ ID နှင့် ရွေးခဲ့သော အဖြေများကို မပို့ပါ။ Android ကြော်ငြာ ID ကို မစုဆောင်းဘဲ ဤမှတ်တမ်းကို ကြော်ငြာအတွက်လည်း မသုံးပါ။</p>
 <h2>ကြော်ငြာ (ပြင်ပ ဝန်ဆောင်မှု)</h2>
 <p>အက်ပ်သည် Google AdMob ဖြင့် ကြော်ငြာများကို ပြသသည်။ AdMob သည် ကြော်ငြာပြသရန်၊ ရလဒ်ကို တိုင်းတာရန်နှင့် လိမ်လည်မှုကို ကာကွယ်ရန် စက်၏ အမှတ်အသား (Android ကြော်ငြာ ID ကဲ့သို့)၊ IP လိပ်စာ (ခန့်မှန်းတည်နေရာကို သိရန် အသုံးပြုနိုင်သည်) နှင့် အက်ပ်အသုံးပြုမှုနှင့် စွမ်းဆောင်ရည်ဆိုင်ရာ အချက်အလက်များကို စုဆောင်းနိုင်သည်။ Google က ဒေတာကို မည်သို့ အသုံးပြုသည်ကို <a href="https://policies.google.com/technologies/partner-sites">Google ဝန်ဆောင်မှုကို သုံးသော ဆိုက် သို့မဟုတ် အက်ပ်များမှ Google က အချက်အလက်ကို မည်သို့ အသုံးပြုသည်</a> တွင် ကြည့်ပါ။</p>
 <h2>ကိုယ်ပိုင်ကြော်ငြာကို ပိတ်ရန်</h2>
-<p>စက်၏ ဆက်တင်များမှ ကြော်ငြာ ID ကို ဖျက်ခြင်း သို့မဟုတ် ပြန်လည်သတ်မှတ်ခြင်း၊ ကိုယ်ပိုင်ကြော်ငြာကို ပိတ်ခြင်း ပြုလုပ်နိုင်သည်။</p>
+<p>ဖုန်း ဆက်တင်မှ ကြော်ငြာ ID ကို ဖျက်ခြင်း သို့မဟုတ် ပြန်သတ်မှတ်ခြင်း၊ ကိုယ်ပိုင်ပြင်ဆင်ထားသော ကြော်ငြာများကို ပိတ်ခြင်း ပြုလုပ်နိုင်သည်။ ဥရောပ စီးပွားရေးဒေသ၊ ယူကေ၊ ဆွစ်ဇာလန် စသည့် ဒေသများတွင် ကြော်ငြာနှင့် ပတ်သက်သော သဘောတူညီချက် စာမျက်နှာ အရင်ပေါ်သည်။ ရွေးချယ်မှုကို "ပရိုဖိုင်" ရှိ "ကြော်ငြာ ကိုယ်ရေးအချက်အလက် ဆက်တင်များ" မှ အချိန်မရွေး ပြောင်းနိုင်သည်။</p>
 <h2>ကလေးများ</h2>
 <p>ဤအက်ပ်ကို ကလေးများအတွက် ရည်ရွယ်ပြုလုပ်ထားခြင်း မဟုတ်ပါ။</p>
 <h2>ပြောင်းလဲမှုများ</h2>
@@ -247,7 +289,7 @@
 
 <section id="ru" lang="ru">
 <h1>Политика конфиденциальности</h1>
-<p class="meta">HSK-GO · Kaika Lab · Последнее обновление: 19 ноября 2026 г.</p>
+<p class="meta">HSK-GO · Kaika Lab · Последнее обновление: 9 декабря 2026 г.</p>
 <p>На этой странице описано, как бесплатное Android-приложение «HSK-GO» (далее — «Приложение») от Kaika Lab обращается с информацией. Приложение не связано с организаторами экзамена HSK.</p>
 <h2>Регистрация и вход</h2>
 <p>Чтобы пользоваться Приложением, нужно создать бесплатный аккаунт. Для регистрации и входа используется Firebase Authentication от Google. При регистрации обрабатываются следующие данные:</p>
@@ -258,17 +300,23 @@
 <li>для защиты от злоупотреблений Firebase также обрабатывает IP-адрес и сведения об устройстве (user agent). Google хранит записанные IP-адреса несколько недель.</li>
 </ul>
 <h2>Какие данные мы храним</h2>
-<p>Для каждого аккаунта мы храним в Cloud Firestore от Google адрес электронной почты, дату и время регистрации, дату и время последнего использования и язык интерфейса. Эти данные используются только для управления аккаунтом и чтобы знать, сколько людей пользуется Приложением. Мы не продаём их и не используем для рекламы.</p>
+<p>Для каждого аккаунта мы храним в Cloud Firestore от Google адрес эл. почты, дату и время регистрации, дату и время последнего использования приложения, язык интерфейса и целевой уровень. Мы используем эти данные только для управления аккаунтом, чтобы показывать задания вашего целевого уровня и чтобы знать число пользователей приложения. Мы не продаём их и не используем для рекламы.</p>
+<h2>Результаты пробных тестов</h2>
+<p>Когда вы отправляете пробный тест, мы сохраняем его результат (уровень, число верных ответов, баллы по частям, выбранные ответы, время начала и отправки) в Cloud Firestore, чтобы вы могли видеть прошлые результаты на экране «Прогресс».</p>
+<h2>Сообщения об ошибках</h2>
+<p>Когда вы отправляете сообщение кнопкой «Сообщить об ошибке» под объяснением, мы сохраняем в Cloud Firestore выбранную категорию, ваш текст, номер задания, язык интерфейса, версию приложения, время отправки и идентификатор пользователя вашего аккаунта. Мы используем сообщения только для исправления заданий и объяснений. Пожалуйста, не указывайте в сообщении своё имя и контактные данные.</p>
 <h2>Где хранятся данные</h2>
 <p>Данные Cloud Firestore хранятся в центре обработки данных Google в Токио (Япония). Firebase Authentication обрабатывает данные в США.</p>
 <h2>Данные, которые остаются только на устройстве</h2>
-<p>Ответы на упражнения и пробные тесты не сохраняются. Выбранный язык интерфейса также хранится на вашем устройстве. При удалении Приложения данные на устройстве также удаляются.</p>
+<p>Ваши ответы и результаты упражнений хранятся только на вашем устройстве и никуда не отправляются. Настройки, например язык интерфейса, тоже хранятся на устройстве. При удалении приложения данные на устройстве удаляются.</p>
 <h2>Удаление аккаунта</h2>
-<p>Вы можете удалить аккаунт в любое время в Приложении: откройте «Аккаунт» внизу главного экрана и нажмите «Удалить аккаунт». Аккаунт и сохранённые данные регистрации удаляются сразу. Данные для входа также удаляются из резервных копий Google в течение 180 дней. Вы также можете попросить удалить аккаунт, написав на <a href="mailto:support@kaikalab.com">support@kaikalab.com</a> с адреса, указанного при регистрации; в этом случае мы удалим его в течение 30 дней. Подробнее: <a href="/hsk/delete-account/#ru">Как удалить аккаунт HSK-GO</a>.</p>
+<p>Вы можете в любой момент удалить аккаунт в приложении: откройте «Аккаунт» в «Профиле» и нажмите «Удалить аккаунт». Аккаунт, сохранённые данные регистрации, результаты пробных тестов и отправленные сообщения об ошибках удаляются сразу. Данные для входа также удаляются из резервных копий Google в течение 180 дней. Данные об использовании не связаны с аккаунтом, поэтому это удаление их не затрагивает. Вы также можете попросить удалить аккаунт, написав на <a href="mailto:support@kaikalab.com">support@kaikalab.com</a> с зарегистрированного адреса; мы удалим его в течение 30 дней. См. <a href="/hsk/delete-account/#ru">Как удалить аккаунт HSK-GO</a>.</p>
+<h2>Данные об использовании (Firebase Analytics)</h2>
+<p>Чтобы улучшать приложение, мы с помощью Firebase Analytics от Google записываем, какие экраны вы открываете, и такие события: начало или отправка пробного теста, ответ на упражнение и открытие «Слова дня». Записи содержат номер приложения на вашем устройстве (идентификатор экземпляра приложения). Мы не отправляем адрес эл. почты, идентификатор пользователя и выбранные ответы. Мы не собираем рекламный идентификатор Android и не используем эти записи для рекламы.</p>
 <h2>Реклама (сторонние сервисы)</h2>
 <p>Приложение показывает рекламу через Google AdMob. Чтобы показывать рекламу, оценивать её эффективность и предотвращать мошенничество, AdMob может собирать идентификаторы устройства (например, рекламный идентификатор Android), IP-адрес (по нему может определяться примерное местоположение), а также сведения о действиях в приложении и его работе. О том, как Google использует данные, см. <a href="https://policies.google.com/technologies/partner-sites">Как Google использует информацию с сайтов и из приложений, которые используют сервисы Google</a>.</p>
 <h2>Отключение персонализированной рекламы</h2>
-<p>В настройках устройства можно удалить или сбросить рекламный идентификатор, а также отключить персонализированную рекламу.</p>
+<p>В настройках устройства можно удалить или сбросить рекламный идентификатор, а также отключить персонализированную рекламу. В Европейской экономической зоне, Великобритании, Швейцарии и некоторых других регионах приложение сначала спрашивает согласие на рекламу. Выбор можно изменить в любой момент в «Профиле» через «Настройки конфиденциальности рекламы».</p>
 <h2>Дети</h2>
 <p>Приложение не предназначено для детей.</p>
 <h2>Изменения</h2>
