@@ -1,14 +1,7 @@
 {
  "version": 1,
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "days": {
-  "2026-11-27": {
-   "level": "N2",
-   "kind": "news",
-   "position": 1,
-   "url": "https://kaikalab.com/jlpt/n2/2026-11-27/news/",
-   "text": "今日の JLPT N2 ニュースから1問。\n本文中の「手がけた」の意味に最も近いものはどれか。\n\nA 遊び方を教えた\nB 批評を書いた\nC 制作に携わった\nD 販売を担当した\n\n答えと解説はこちら（Daily JLPT N2 quiz）\nhttps://kaikalab.com/jlpt/n2/2026-11-27/news/\n#JLPT #JLPTN2"
-  },
   "2026-11-28": {
    "level": "N3",
    "kind": "reading",
@@ -92,6 +85,13 @@
    "position": 1,
    "url": "https://kaikalab.com/jlpt/n1/2026-12-11/news/",
    "text": "今日の JLPT N1 ニュースから1問。\n本文中の「構成する」の意味に最も近いものはどれか。\n\nA 全体から一部を除く\nB 全体の一部として組み立てる\nC 全体をまとめて整理する\nD 全体を新しく作り直す\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-12-11/news/\n#JLPT #JLPTN1"
+  },
+  "2026-12-12": {
+   "level": "N3",
+   "kind": "news",
+   "position": 1,
+   "url": "https://kaikalab.com/jlpt/n3/2026-12-12/news/",
+   "text": "今日の JLPT N3 ニュースから1問。\nこのニュースで「本大会」とは何を指していますか。\n\nA カタールとの試合\nB 2027年のワールドカップ\nC アジア地区の2次予選\nD バスケットボールの考案\n\n答えと解説はこちら（Daily JLPT N3 quiz）\nhttps://kaikalab.com/jlpt/n3/2026-12-12/news/\n#JLPT #JLPTN3"
   }
  }
 }
