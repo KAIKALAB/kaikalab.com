@@ -1,14 +1,7 @@
 {
  "version": 1,
- "built": "2026-12-14",
+ "built": "2026-12-15",
  "days": {
-  "2026-11-30": {
-   "level": "N1",
-   "kind": "news",
-   "position": 1,
-   "url": "https://kaikalab.com/jlpt/n1/2026-11-30/news/",
-   "text": "今日の JLPT N1 ニュースから1問。\n本文中の「統率し指揮する」に最も近い意味の表現はどれか。\n\nA まとめて導く\nB 選手を育てる\nC 記録を残す\nD 意見を集める\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-11-30/news/\n#JLPT #JLPTN1"
-  },
   "2026-12-01": {
    "level": "N3",
    "kind": "reading",
@@ -92,6 +85,13 @@
    "position": 1,
    "url": "https://kaikalab.com/jlpt/n2/2026-12-14/reading/",
    "text": "今日の JLPT N2 読解から1問。\n本文によると、「察する」ことの利点は何か。\n\nA 人間関係を円滑に進められる点\nB 全員が同じ意見を持つようになる点\nC 相手の意図を正確に理解できる点\nD 会議の進行が効率的になる点\n\n答えと解説はこちら（Daily JLPT N2 quiz）\nhttps://kaikalab.com/jlpt/n2/2026-12-14/reading/\n#JLPT #JLPTN2"
+  },
+  "2026-12-15": {
+   "level": "N1",
+   "kind": "news",
+   "position": 3,
+   "url": "https://kaikalab.com/jlpt/n1/2026-12-15/news/",
+   "text": "今日の JLPT N1 ニュースから1問。\n本文によると、東芝の練習グラウンドがある場所はどこか。\n\nA 京都府久御山町\nB 神奈川県川崎市\nC 神奈川県横浜市\nD 大阪府大阪市\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-12-15/news/\n#JLPT #JLPTN1"
   }
  }
 }
