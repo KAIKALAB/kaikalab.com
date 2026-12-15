@@ -1,14 +1,7 @@
 {
  "version": 1,
- "built": "2026-12-15",
+ "built": "2026-12-16",
  "days": {
-  "2026-12-01": {
-   "level": "N3",
-   "kind": "reading",
-   "position": 2,
-   "url": "https://kaikalab.com/jlpt/n3/2026-12-01/reading/",
-   "text": "今日の JLPT N3 読解から1問。\n本文によると、夏の行事にはどのようなものがあるか。\n\nA 紅葉狩りと初詣\nB 花見と月見\nC 花火大会とお盆の行事\nD お正月と節分\n\n答えと解説はこちら（Daily JLPT N3 quiz）\nhttps://kaikalab.com/jlpt/n3/2026-12-01/reading/\n#JLPT #JLPTN3"
-  },
   "2026-12-02": {
    "level": "N3",
    "kind": "news",
@@ -92,6 +85,13 @@
    "position": 3,
    "url": "https://kaikalab.com/jlpt/n1/2026-12-15/news/",
    "text": "今日の JLPT N1 ニュースから1問。\n本文によると、東芝の練習グラウンドがある場所はどこか。\n\nA 京都府久御山町\nB 神奈川県川崎市\nC 神奈川県横浜市\nD 大阪府大阪市\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-12-15/news/\n#JLPT #JLPTN1"
+  },
+  "2026-12-16": {
+   "level": "N1",
+   "kind": "news",
+   "position": 1,
+   "url": "https://kaikalab.com/jlpt/n1/2026-12-16/news/",
+   "text": "今日の JLPT N1 ニュースから1問。\n本文の「展開する」の意味に最も近いものはどれか。\n\nA 契約の料金を引き下げる\nB 障害の原因を調べる\nC 製品を回収して直す\nD 事業を広げて行う\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-12-16/news/\n#JLPT #JLPTN1"
   }
  }
 }
