@@ -1,14 +1,7 @@
 {
  "version": 1,
- "built": "2026-12-24",
+ "built": "2026-12-25",
  "days": {
-  "2026-12-11": {
-   "level": "N1",
-   "kind": "news",
-   "position": 1,
-   "url": "https://kaikalab.com/jlpt/n1/2026-12-11/news/",
-   "text": "今日の JLPT N1 ニュースから1問。\n本文中の「構成する」の意味に最も近いものはどれか。\n\nA 全体から一部を除く\nB 全体の一部として組み立てる\nC 全体をまとめて整理する\nD 全体を新しく作り直す\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-12-11/news/\n#JLPT #JLPTN1"
-  },
   "2026-12-12": {
    "level": "N3",
    "kind": "news",
@@ -78,6 +71,13 @@
    "position": 1,
    "url": "https://kaikalab.com/jlpt/n2/2026-12-22/news/",
    "text": "今日の JLPT N2 ニュースから1問。\n本文中の「にちなんで」に最も近い意味はどれか。\n\nA 名前をなくして\nB 名前をかくして\nC 名前をかえて\nD 名前をまねて\n\n答えと解説はこちら（Daily JLPT N2 quiz）\nhttps://kaikalab.com/jlpt/n2/2026-12-22/news/\n#JLPT #JLPTN2"
+  },
+  "2026-12-25": {
+   "level": "N1",
+   "kind": "reading",
+   "position": 2,
+   "url": "https://kaikalab.com/jlpt/n1/2026-12-25/reading/",
+   "text": "今日の JLPT N1 読解から1問。\n本文で「目に見えない要素」として挙げられているものはどれか。\n\nA 選手の疲労や互いへの信頼感\nB 過去の試合の膨大な記録\nC チームの連敗の回数\nD データ上でのチームの優勢度\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-12-25/reading/\n#JLPT #JLPTN1"
   }
  }
 }
