@@ -1,14 +1,7 @@
 {
  "version": 1,
- "built": "2026-12-25",
+ "built": "2026-12-26",
  "days": {
-  "2026-12-12": {
-   "level": "N3",
-   "kind": "news",
-   "position": 1,
-   "url": "https://kaikalab.com/jlpt/n3/2026-12-12/news/",
-   "text": "今日の JLPT N3 ニュースから1問。\nこのニュースで「本大会」とは何を指していますか。\n\nA カタールとの試合\nB 2027年のワールドカップ\nC アジア地区の2次予選\nD バスケットボールの考案\n\n答えと解説はこちら（Daily JLPT N3 quiz）\nhttps://kaikalab.com/jlpt/n3/2026-12-12/news/\n#JLPT #JLPTN3"
-  },
   "2026-12-13": {
    "level": "N3",
    "kind": "news",
@@ -78,6 +71,13 @@
    "position": 2,
    "url": "https://kaikalab.com/jlpt/n1/2026-12-25/reading/",
    "text": "今日の JLPT N1 読解から1問。\n本文で「目に見えない要素」として挙げられているものはどれか。\n\nA 選手の疲労や互いへの信頼感\nB 過去の試合の膨大な記録\nC チームの連敗の回数\nD データ上でのチームの優勢度\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-12-25/reading/\n#JLPT #JLPTN1"
+  },
+  "2026-12-26": {
+   "level": "N1",
+   "kind": "news",
+   "position": 1,
+   "url": "https://kaikalab.com/jlpt/n1/2026-12-26/news/",
+   "text": "今日の JLPT N1 ニュースから1問。\n本文中の「下し」の意味として最も近いものはどれか。\n\nA 相手と引き分けた\nB 相手を負かした\nC 相手に負けた\nD 相手と対局しなかった\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-12-26/news/\n#JLPT #JLPTN1"
   }
  }
 }
