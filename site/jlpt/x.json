@@ -1,14 +1,7 @@
 {
  "version": 1,
- "built": "2026-12-27",
+ "built": "2026-12-28",
  "days": {
-  "2026-12-14": {
-   "level": "N2",
-   "kind": "reading",
-   "position": 1,
-   "url": "https://kaikalab.com/jlpt/n2/2026-12-14/reading/",
-   "text": "今日の JLPT N2 読解から1問。\n本文によると、「察する」ことの利点は何か。\n\nA 人間関係を円滑に進められる点\nB 全員が同じ意見を持つようになる点\nC 相手の意図を正確に理解できる点\nD 会議の進行が効率的になる点\n\n答えと解説はこちら（Daily JLPT N2 quiz）\nhttps://kaikalab.com/jlpt/n2/2026-12-14/reading/\n#JLPT #JLPTN2"
-  },
   "2026-12-15": {
    "level": "N1",
    "kind": "news",
@@ -71,6 +64,13 @@
    "position": 1,
    "url": "https://kaikalab.com/jlpt/n1/2026-12-26/news/",
    "text": "今日の JLPT N1 ニュースから1問。\n本文中の「下し」の意味として最も近いものはどれか。\n\nA 相手と引き分けた\nB 相手を負かした\nC 相手に負けた\nD 相手と対局しなかった\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-12-26/news/\n#JLPT #JLPTN1"
+  },
+  "2026-12-28": {
+   "level": "N1",
+   "kind": "news",
+   "position": 2,
+   "url": "https://kaikalab.com/jlpt/n1/2026-12-28/news/",
+   "text": "今日の JLPT N1 ニュースから1問。\n日本銀行は、この会合で何を決めたか。\n\nA 金融緩和に切り替えること\nB 政策金利を1.5まで下げること\nC 政策金利を1.5まで高めること\nD 政策委員会を新しく設置すること\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2026-12-28/news/\n#JLPT #JLPTN1"
   }
  }
 }
