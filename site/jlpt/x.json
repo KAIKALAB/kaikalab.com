@@ -1,14 +1,7 @@
 {
  "version": 1,
- "built": "2027-01-01",
+ "built": "2027-01-02",
  "days": {
-  "2026-12-19": {
-   "level": "N3",
-   "kind": "reading",
-   "position": 1,
-   "url": "https://kaikalab.com/jlpt/n3/2026-12-19/reading/",
-   "text": "今日の JLPT N3 読解から1問。\n筆者は、この教室に最初どのような目的で参加していましたか。\n\nA 先生から作り方を学ぶため\nB 娘に失敗の経験をさせるため\nC おもちゃを作ることのため\nD 親同士で交流するため\n\n答えと解説はこちら（Daily JLPT N3 quiz）\nhttps://kaikalab.com/jlpt/n3/2026-12-19/reading/\n#JLPT #JLPTN3"
-  },
   "2026-12-20": {
    "level": "N3",
    "kind": "news",
@@ -64,6 +57,13 @@
    "position": 1,
    "url": "https://kaikalab.com/jlpt/n3/2027-01-01/news/",
    "text": "今日の JLPT N3 ニュースから1問。\n「個人戦」とは、この本文ではどのような意味ですか。\n\nA 一人で出場する試合\nB 国や地域の代表が戦う試合\nC 選手が一対一で戦う試合\nD 選手やペアで出場する試合\n\n答えと解説はこちら（Daily JLPT N3 quiz）\nhttps://kaikalab.com/jlpt/n3/2027-01-01/news/\n#JLPT #JLPTN3"
+  },
+  "2027-01-02": {
+   "level": "N1",
+   "kind": "news",
+   "position": 1,
+   "url": "https://kaikalab.com/jlpt/n1/2027-01-02/news/",
+   "text": "今日の JLPT N1 ニュースから1問。\n本文中の「最高峰」の意味に最も近いものはどれか。\n\nA 最も参加校の多いもの\nB 最も歴史の古いもの\nC 最も重要でレベルの高いもの\nD 最も観客の多いもの\n\n答えと解説はこちら（Daily JLPT N1 quiz）\nhttps://kaikalab.com/jlpt/n1/2027-01-02/news/\n#JLPT #JLPTN1"
   }
  }
 }
